@@ -1,0 +1,12 @@
+# Arduino build/temp folders
+build/
+*.elf
+*.hex
+*.bin
+*.map
+
+# IDE files
+.vscode/
+
+# Security: NEVER upload the secrets file!
+secrets.h
